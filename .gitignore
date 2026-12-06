@@ -1,0 +1,10 @@
+_scaffold/
+node_modules/
+.next/
+backend/data/
+backend/build/
+backend/.gradle/
+mobile/build/
+mobile/.dart_tool/
+mobile/.idea/
+*.log

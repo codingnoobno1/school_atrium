@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: atrium
+  datasource:
+    url: jdbc:h2:file:./data/atrium;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+server:
+  port: 8080
+
+atrium:
+  jwt-secret: atrium-school-demo-secret-key-please-change-32
+  jwt-days: 14
+
+logging:
+  level:
+    org.hibernate.SQL: warn
